@@ -1,0 +1,73 @@
+{
+  "company": "Support Automation",
+  "slug": "support-automation",
+  "problem": "Teams adopting AI support automation need structured knowledge, safe rules, escalation boundaries, and personal-data masking before automating repetitive inquiries.",
+  "target_users": [
+    "CX managers",
+    "support operations teams",
+    "small-business operators",
+    "AI workflow administrators"
+  ],
+  "boundaries": [
+    "Use public websites, FAQ pages, and synthetic transcripts only.",
+    "Do not include real customer personal data in prompts, files, or outputs.",
+    "This profile prepares readiness artifacts; it is not a replacement for a production support agent."
+  ],
+  "seed_sources": [
+    {
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "why": "Public AI risk-management guidance for governance, measurement, and operations."
+    },
+    {
+      "url": "https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2275",
+      "why": "Public privacy-by-design guidance for AI systems."
+    },
+    {
+      "url": "https://www.ftc.gov/business-guidance/blog/2023/02/keep-your-ai-claims-check",
+      "why": "Public guidance on checking AI claims before using them in business communication."
+    }
+  ],
+  "query_pack": [
+    "AI customer support automation rules knowledge escalation public source",
+    "AI support workflow personal information masking public guidance",
+    "customer support automation evidence quality public source",
+    "AI support workflow escalation boundaries public source"
+  ],
+  "claim_templates": [
+    {
+      "claim": "AI customer-support readiness depends on rules, structured knowledge, executable tasks, and continuous improvement.",
+      "risk": "high",
+      "preferred_domains": [
+        "nist.gov",
+        "ftc.gov"
+      ],
+      "counter_queries": [
+        "AI customer support rules not needed",
+        "customer support AI no escalation boundaries"
+      ]
+    },
+    {
+      "claim": "Customer-support AI workflows should mask personal information before sending conversation data to an LLM.",
+      "risk": "high",
+      "preferred_domains": [
+        "pipc.go.kr",
+        "nist.gov"
+      ],
+      "counter_queries": [
+        "customer support AI transcripts no PII masking needed",
+        "AI support personal data masking unnecessary"
+      ]
+    }
+  ],
+  "evidence_keywords": [
+    "AI",
+    "customer support",
+    "automation",
+    "rule",
+    "knowledge",
+    "PII",
+    "masking",
+    "escalation",
+    "conversation"
+  ]
+}

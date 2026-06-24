@@ -1,0 +1,10 @@
+work/
+logs/
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+.claude/
+.codex/hooks.json
+*.tmp
+*.bak

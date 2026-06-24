@@ -1,0 +1,31 @@
+# Public release hygiene
+AGENTS.md
+docs/
+logs/
+submissions/
+research/
+dist/
+work/
+tools/
+plugins/ax-reference-core/
+tests/test_claim_evidence_auditor.py
+
+# Local agent and Codex runtime state
+.claude/
+.codegraph/
+.codex/
+.omo/
+.omx/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Dependencies and generated package-manager state
+node_modules/
+package.json
+package-lock.json
+
+# Local hook bundle and temporary files
+log-hooks.zip
+*.tmp
+*.bak

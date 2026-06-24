@@ -1,0 +1,77 @@
+{
+  "company": "Generic Business",
+  "slug": "generic-business",
+  "problem": "Business documents often contain confident claims about AI, privacy, customer operations, or market impact without enough public evidence.",
+  "target_users": [
+    "strategy teams",
+    "product marketers",
+    "customer operations leaders",
+    "research and writing teams"
+  ],
+  "boundaries": [
+    "Use public, verifiable sources only.",
+    "Use synthetic documents for demos.",
+    "Do not include private company data, personal data, API keys, passwords, or tokens.",
+    "This plugin supports drafting and review; it does not provide legal, financial, medical, or audit advice."
+  ],
+  "seed_sources": [
+    {
+      "url": "https://www.oecd.org/en/topics/artificial-intelligence.html",
+      "why": "Public AI policy and governance context."
+    },
+    {
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "why": "Public AI risk-management framework."
+    },
+    {
+      "url": "https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2275",
+      "why": "Public privacy-by-design guidance for AI systems."
+    }
+  ],
+  "query_pack": [
+    "public source AI risk management privacy by design claim evidence",
+    "business document unsupported claims public evidence rewrite",
+    "AI customer support privacy personal information masking public guidance",
+    "source ledger claim audit public references"
+  ],
+  "claim_templates": [
+    {
+      "claim": "AI workflows should be reviewed for privacy, risk, and evidence quality before operational use.",
+      "risk": "high",
+      "preferred_domains": [
+        "nist.gov",
+        "oecd.org",
+        "pipc.go.kr"
+      ],
+      "counter_queries": [
+        "AI workflow privacy risk review unnecessary",
+        "AI operational use no evidence quality review"
+      ]
+    },
+    {
+      "claim": "Absolute claims about AI performance should be narrowed unless public evidence directly supports them.",
+      "risk": "normal",
+      "preferred_domains": [
+        "nist.gov",
+        "oecd.org"
+      ],
+      "counter_queries": [
+        "AI performance claims guaranteed public evidence",
+        "absolute AI claims no citation needed"
+      ]
+    }
+  ],
+  "evidence_keywords": [
+    "AI",
+    "claim",
+    "source",
+    "evidence",
+    "privacy",
+    "personal information",
+    "mask",
+    "risk",
+    "customer support",
+    "workflow",
+    "public"
+  ]
+}

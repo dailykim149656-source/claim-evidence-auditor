@@ -1,0 +1,76 @@
+{
+  "company": "Travel Planning",
+  "slug": "travel-planning",
+  "problem": "Travel planning spans transportation, stays, activities, dates, companions, budgets, and local constraints; AI travel content needs source-backed evaluation to reduce hallucination and improve user trust.",
+  "target_users": [
+    "travel product managers",
+    "AI product engineers",
+    "content QA teams",
+    "customer operations teams"
+  ],
+  "boundaries": [
+    "Do not assert live price or availability without an official source.",
+    "Use public or synthetic product data only.",
+    "This profile evaluates content and scenarios; it is not a booking engine."
+  ],
+  "seed_sources": [
+    {
+      "url": "https://www.oecd.org/en/topics/tourism.html",
+      "why": "Public tourism policy and measurement context."
+    },
+    {
+      "url": "https://www.unwto.org/tourism-statistics",
+      "why": "Public tourism statistics and data-quality context."
+    },
+    {
+      "url": "https://www.ftc.gov/business-guidance/blog/2023/02/keep-your-ai-claims-check",
+      "why": "Public guidance on avoiding unsupported AI claims."
+    }
+  ],
+  "query_pack": [
+    "AI travel planning hallucination date availability public source",
+    "travel product content quality AI assisted QA public evidence",
+    "travel itinerary planning constraints dates availability evidence",
+    "tourism data quality public source AI planning"
+  ],
+  "claim_templates": [
+    {
+      "claim": "AI travel planning should check date, availability, and itinerary constraints before presenting booking-ready recommendations.",
+      "risk": "high",
+      "preferred_domains": [
+        "oecd.org",
+        "unwto.org",
+        "ftc.gov"
+      ],
+      "counter_queries": [
+        "AI travel planning no date availability checks",
+        "AI itinerary recommendations guaranteed without live data"
+      ]
+    },
+    {
+      "claim": "Travel product title and content quality is a repeated operational problem that can be improved with AI-assisted QA.",
+      "risk": "normal",
+      "preferred_domains": [
+        "ftc.gov",
+        "oecd.org"
+      ],
+      "counter_queries": [
+        "travel product title optimization AI low quality",
+        "travel product content QA AI not useful"
+      ]
+    }
+  ],
+  "evidence_keywords": [
+    "flight",
+    "stay",
+    "tour",
+    "activity",
+    "itinerary",
+    "date",
+    "availability",
+    "hallucination",
+    "travel",
+    "booking",
+    "product title"
+  ]
+}

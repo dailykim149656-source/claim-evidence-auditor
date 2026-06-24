@@ -1,0 +1,20 @@
+{
+  "name": "claim-tools",
+  "interface": {
+    "displayName": "Claim Tools"
+  },
+  "plugins": [
+    {
+      "name": "claim-evidence-auditor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/claim-evidence-auditor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

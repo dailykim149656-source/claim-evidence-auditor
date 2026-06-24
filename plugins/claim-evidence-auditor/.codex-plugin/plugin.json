@@ -1,0 +1,34 @@
+{
+  "name": "claim-evidence-auditor",
+  "version": "0.1.0",
+  "description": "Claim-Evidence-Auditor plugin for finding weak claims, matching public evidence, and suggesting safer rewrites.",
+  "author": {
+    "name": "Open Source Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claims",
+    "citations",
+    "evidence",
+    "public-sources",
+    "source-ledger",
+    "rewrite"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Claim Evidence Auditor",
+    "shortDescription": "Find weak claims, attach public evidence, and propose hedged rewrites.",
+    "longDescription": "A Codex plugin that audits documents for unsupported or overconfident claims, maps them to public-source evidence, generates source ledgers, and suggests lower-risk rewrites when evidence is weak.",
+    "developerName": "Open Source Contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Use Claim Evidence Auditor to audit this document against public sources.",
+      "Use Claim Evidence Auditor to create a source ledger and rewrite unsupported claims."
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "company": "Risk Controls",
+  "slug": "risk-controls",
+  "problem": "Organizations need traceable evidence requests and public-source-backed readiness checks as AI and cyber risks become part of internal-control and enterprise-risk discussions.",
+  "target_users": [
+    "internal-control owners",
+    "audit response teams",
+    "risk and compliance teams",
+    "professional-service consultants"
+  ],
+  "boundaries": [
+    "This profile is a preparation and evidence-mapping aid only.",
+    "It does not provide accounting, audit, tax, legal, or assurance opinions.",
+    "Use public or synthetic sample documents only."
+  ],
+  "seed_sources": [
+    {
+      "url": "https://www.nist.gov/cyberframework",
+      "why": "Public cybersecurity risk-management framework."
+    },
+    {
+      "url": "https://www.coso.org/guidance-on-ic",
+      "why": "Public internal-control framework and guidance context."
+    },
+    {
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "why": "Public AI risk-management framework."
+    }
+  ],
+  "query_pack": [
+    "AI cyber risk internal control evidence public source",
+    "enterprise risk management AI cyber internal controls public source",
+    "internal control evidence request readiness AI risk",
+    "cybersecurity framework internal control public evidence"
+  ],
+  "claim_templates": [
+    {
+      "claim": "AI and cyber risks are becoming part of internal-control and enterprise-risk discussions.",
+      "risk": "high",
+      "preferred_domains": [
+        "nist.gov",
+        "coso.org"
+      ],
+      "counter_queries": [
+        "internal control AI cyber risk not material",
+        "AI cyber risk internal control overstated"
+      ]
+    },
+    {
+      "claim": "Evidence requests for AI and cyber controls should be traceable to public frameworks or documented internal criteria.",
+      "risk": "normal",
+      "preferred_domains": [
+        "nist.gov",
+        "coso.org"
+      ],
+      "counter_queries": [
+        "AI cyber controls no evidence requests needed",
+        "control evidence traceability not needed"
+      ]
+    }
+  ],
+  "evidence_keywords": [
+    "internal control",
+    "AI",
+    "cyber",
+    "risk",
+    "evidence",
+    "audit",
+    "framework",
+    "control",
+    "professional service"
+  ]
+}
